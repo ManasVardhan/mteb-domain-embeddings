@@ -1,0 +1,38 @@
+# Core ML
+torch>=2.1.0
+transformers>=4.44.0
+sentence-transformers>=3.0.0
+accelerate>=0.25.0
+
+# MTEB evaluation
+mteb>=1.12.0
+
+# Data processing
+datasets>=2.14.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Hard negative mining
+rank-bm25>=0.2.2
+faiss-cpu>=1.7.4
+
+# Synthetic data generation
+openai>=1.0.0
+requests>=2.31.0
+
+# Training
+peft>=0.7.0
+bitsandbytes>=0.41.0
+trl>=0.7.0
+
+# Utilities
+tqdm>=4.65.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Notebook utilities
+ipywidgets>=8.0.0
+
+# HuggingFace Hub
+huggingface-hub>=0.20.0

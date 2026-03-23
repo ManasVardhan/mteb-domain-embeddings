@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files
+data/
+*.csv
+*.tsv
+*.jsonl
+*.json
+!requirements.txt
+!notebooks/*.ipynb
+
+# Model checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Results (keep structure, ignore large outputs)
+results/*.json
+results/**/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+wandb/
+runs/
+lightning_logs/
+
+# Secrets
+.env
+*.key
+
+# Large files
+*.tar.gz
+*.zip
+*.tar
+*.gz
